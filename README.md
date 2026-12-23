@@ -7,12 +7,12 @@
 
 ### <img src="https://raw.githubusercontent.com/Jally3/Jive/main/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png" width="40" align="center" alt=""> &nbsp;[Jive](https://github.com/Jally3/Jive) &nbsp; <sub>Flutter · Dart</sub>
 
-视频播到一半断了，Jive 会自动查找同一集的其他播放源，尝试从断点继续播放。也支持画中画和离线下载。
+播放源失效时，Jive 会自动查找同一集的其他来源，尝试从中断处续播。也支持画中画和离线下载。
 
-[查看项目](https://github.com/Jally3/Jive) &nbsp;·&nbsp; [小窗与画中画](https://github.com/Jally3/Jive/blob/main/doc/player/PLAYER_WINDOWS.md)
+[播放器截图](https://github.com/Jally3/Jive/blob/main/doc/website/screenshots/03-player.png) &nbsp;·&nbsp; [小窗与画中画](https://github.com/Jally3/Jive/blob/main/doc/player/PLAYER_WINDOWS.md) &nbsp;·&nbsp; [查看源码](https://github.com/Jally3/Jive)
 
 ### <img src="https://raw.githubusercontent.com/Jally3/LightWatch/main/docs/images/icon.png" width="40" align="center" alt=""> &nbsp;[LightWatch](https://github.com/Jally3/LightWatch) &nbsp; <sub>Swift · AppKit</sub>
 
-用桌面悬浮窗查看 Mac 的 CPU 和内存占用。持续高负载触发告警时，LightWatch 会保存进程快照，方便事后排查。
+在 Mac 桌面随时查看 CPU 和内存占用。高负载触发告警时，LightWatch 会保存进程快照，方便回看当时哪些应用占用了资源。
 
-[下载 Mac 版](https://github.com/Jally3/LightWatch/releases/latest) &nbsp;·&nbsp; [查看源码](https://github.com/Jally3/LightWatch)
+[监控面板截图](https://github.com/Jally3/LightWatch/blob/main/docs/images/main.png) &nbsp;·&nbsp; [下载 Mac 版](https://github.com/Jally3/LightWatch/releases/latest) &nbsp;·&nbsp; [查看源码](https://github.com/Jally3/LightWatch)

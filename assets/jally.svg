@@ -9,7 +9,7 @@
       <stop stop-color="#3b97fa" stop-opacity="0"/>
       <stop offset=".28" stop-color="#008bf5"/>
       <stop offset=".59" stop-color="#1945f4"/>
-      <stop offset=".8" stop-color="#6663f9"/>
+      <stop offset=".8" stop-color="#396bff"/>
       <stop offset="1" stop-color="#3ebeff"/>
     </linearGradient>
     <clipPath id="frame"><rect width="1040" height="260" rx="32"/></clipPath>
@@ -54,7 +54,7 @@
     <path d="M414 205 C560 114 709 360 833 194 S987 -192 1160 187"/>
   </g>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
-    <text x="59" y="136" font-size="100" font-weight="700" letter-spacing="-5" fill="#15171d">Jally<tspan fill="#006ef5">.</tspan></text>
+    <text x="59" y="136" font-size="100" font-weight="700" letter-spacing="-5" fill="#0d1021">Jally<tspan fill="#f4b51b">.</tspan></text>
     <text x="64" y="197" font-size="32" letter-spacing="-.7" fill="#505868">Independent developer</text>
   </g>
 </svg>

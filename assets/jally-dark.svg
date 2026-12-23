@@ -2,14 +2,14 @@
   <title id="title">Jally · Independent developer</title>
   <defs>
     <linearGradient id="paper" x2="1" y2=".25">
-      <stop stop-color="#15191f"/>
+      <stop stop-color="#0d1021"/>
       <stop offset="1" stop-color="#101e3c"/>
     </linearGradient>
     <linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="468" x2="1080">
       <stop stop-color="#3b97fa" stop-opacity="0"/>
       <stop offset=".28" stop-color="#66d6ff"/>
       <stop offset=".59" stop-color="#4d8bff"/>
-      <stop offset=".8" stop-color="#9491ff"/>
+      <stop offset=".8" stop-color="#779dff"/>
       <stop offset="1" stop-color="#3ebeff"/>
     </linearGradient>
     <clipPath id="frame"><rect width="1040" height="260" rx="32"/></clipPath>
@@ -54,7 +54,7 @@
     <path d="M414 205 C560 114 709 360 833 194 S987 -192 1160 187"/>
   </g>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
-    <text x="59" y="136" font-size="100" font-weight="700" letter-spacing="-5" fill="#f6f8ff">Jally<tspan fill="#56a5ff">.</tspan></text>
+    <text x="59" y="136" font-size="100" font-weight="700" letter-spacing="-5" fill="#f6f8ff">Jally<tspan fill="#ffdf53">.</tspan></text>
     <text x="64" y="197" font-size="32" letter-spacing="-.7" fill="#b7c4da">Independent developer</text>
   </g>
 </svg>
