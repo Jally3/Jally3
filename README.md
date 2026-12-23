@@ -3,7 +3,7 @@
   <img src="./assets/jally.svg" width="100%" alt="Jally · Independent developer">
 </picture>
 
-我做跨平台播放器，也写 Mac 小工具。
+我做跨平台播放器，也写 Mac 小工具。 &nbsp; [个人博客 · Ricky Lab](https://hey-rickytse.com/)
 
 <table>
   <tr>
