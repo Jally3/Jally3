@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 260" width="1040" height="260" role="img" aria-labelledby="title">
+  <title id="title">Jally · Independent developer</title>
+  <defs>
+    <linearGradient id="paper" x2="1" y2=".25">
+      <stop stop-color="#15191f"/>
+      <stop offset="1" stop-color="#101e3c"/>
+    </linearGradient>
+    <linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="468" x2="1080">
+      <stop stop-color="#3b97fa" stop-opacity="0"/>
+      <stop offset=".28" stop-color="#66d6ff"/>
+      <stop offset=".59" stop-color="#4d8bff"/>
+      <stop offset=".8" stop-color="#9491ff"/>
+      <stop offset="1" stop-color="#3ebeff"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1040" height="260" rx="32"/></clipPath>
+  </defs>
+  <rect width="1040" height="260" rx="32" fill="url(#paper)"/>
+  <g clip-path="url(#frame)" fill="none" stroke="url(#wave)" stroke-width="1.8" stroke-opacity=".82">
+    <path d="M414 169 C560 179 614 -105 806 137 S987 65 1160 -35"/>
+    <path d="M414 170 C560 177 617 -92 807 139 S987 58 1160 -29"/>
+    <path d="M414 171 C560 175 619 -78 808 140 S987 50 1160 -22"/>
+    <path d="M414 172 C560 173 622 -65 808 142 S987 43 1160 -16"/>
+    <path d="M414 173 C560 172 625 -52 809 144 S987 36 1160 -10"/>
+    <path d="M414 174 C560 170 628 -39 810 145 S987 28 1160 -3"/>
+    <path d="M414 175 C560 168 630 -25 811 147 S987 21 1160 3"/>
+    <path d="M414 176 C560 166 633 -12 811 148 S987 14 1160 9"/>
+    <path d="M414 177 C560 164 636 1 812 150 S987 6 1160 16"/>
+    <path d="M414 178 C560 162 638 15 813 152 S987 -1 1160 22"/>
+    <path d="M414 179 C560 160 641 28 814 153 S987 -8 1160 28"/>
+    <path d="M414 180 C560 159 644 41 814 155 S987 -16 1160 35"/>
+    <path d="M414 181 C560 157 647 54 815 157 S987 -23 1160 41"/>
+    <path d="M414 182 C560 155 649 68 816 158 S987 -30 1160 47"/>
+    <path d="M414 183 C560 153 652 81 817 160 S987 -38 1160 54"/>
+    <path d="M414 184 C560 151 655 94 818 161 S987 -45 1160 60"/>
+    <path d="M414 185 C560 149 657 108 818 163 S987 -52 1160 66"/>
+    <path d="M414 186 C560 147 660 121 819 165 S987 -60 1160 73"/>
+    <path d="M414 188 C560 146 663 134 820 166 S987 -67 1160 79"/>
+    <path d="M414 189 C560 144 666 147 821 168 S987 -75 1160 86"/>
+    <path d="M414 190 C560 142 668 161 821 170 S987 -82 1160 92"/>
+    <path d="M414 191 C560 140 671 174 822 171 S987 -89 1160 98"/>
+    <path d="M414 192 C560 138 674 187 823 173 S987 -97 1160 105"/>
+    <path d="M414 193 C560 136 676 201 824 174 S987 -104 1160 111"/>
+    <path d="M414 194 C560 134 679 214 825 176 S987 -111 1160 117"/>
+    <path d="M414 195 C560 133 682 227 825 178 S987 -119 1160 124"/>
+    <path d="M414 196 C560 131 685 240 826 179 S987 -126 1160 130"/>
+    <path d="M414 197 C560 129 687 254 827 181 S987 -133 1160 136"/>
+    <path d="M414 198 C560 127 690 267 828 183 S987 -141 1160 143"/>
+    <path d="M414 199 C560 125 693 280 828 184 S987 -148 1160 149"/>
+    <path d="M414 200 C560 123 695 294 829 186 S987 -155 1160 155"/>
+    <path d="M414 201 C560 121 698 307 830 187 S987 -163 1160 162"/>
+    <path d="M414 202 C560 120 701 320 831 189 S987 -170 1160 168"/>
+    <path d="M414 203 C560 118 704 333 831 191 S987 -177 1160 174"/>
+    <path d="M414 204 C560 116 706 347 832 192 S987 -185 1160 181"/>
+    <path d="M414 205 C560 114 709 360 833 194 S987 -192 1160 187"/>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <text x="59" y="136" font-size="100" font-weight="700" letter-spacing="-5" fill="#f6f8ff">Jally<tspan fill="#56a5ff">.</tspan></text>
+    <text x="64" y="197" font-size="32" letter-spacing="-.7" fill="#b7c4da">Independent developer</text>
+  </g>
+</svg>
