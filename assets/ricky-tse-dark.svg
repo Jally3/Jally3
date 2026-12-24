@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 260" width="1040" height="260" role="img" aria-labelledby="title">
-  <title id="title">Jally · Independent developer</title>
+  <title id="title">Ricky Tse · Independent developer</title>
   <defs>
     <linearGradient id="paper" x2="1" y2=".25">
       <stop stop-color="#0d1021"/>
@@ -54,7 +54,7 @@
     <path d="M414 205 C560 114 709 360 833 194 S987 -192 1160 187"/>
   </g>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
-    <text x="59" y="136" font-size="100" font-weight="700" letter-spacing="-5" fill="#f6f8ff">Jally<tspan fill="#ffdf53">.</tspan></text>
+    <text x="59" y="136" font-size="84" font-weight="700" letter-spacing="-2" word-spacing="5" fill="#f6f8ff">Ricky Tse<tspan fill="#ffdf53">.</tspan></text>
     <text x="64" y="197" font-size="32" letter-spacing="-.7" fill="#b7c4da">Independent developer</text>
   </g>
 </svg>
