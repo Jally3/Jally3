@@ -29,17 +29,19 @@
 </table>
 
 <p align="center">
-  <img src="./assets/tools/flutter.svg" width="18" height="18" align="middle" alt="">&nbsp;Flutter &nbsp; &nbsp;
-  <img src="./assets/tools/dart.svg" width="18" height="18" align="middle" alt="">&nbsp;Dart &nbsp; &nbsp;
-  <img src="./assets/tools/swift.svg" width="18" height="18" align="middle" alt="">&nbsp;Swift &nbsp; &nbsp;
-  <img src="./assets/tools/android.svg" width="18" height="18" align="middle" alt="">&nbsp;Android &nbsp; &nbsp;
-  <img src="./assets/tools/typescript.svg" width="18" height="18" align="middle" alt="">&nbsp;TypeScript &nbsp; &nbsp;
-  <img src="./assets/tools/git.svg" width="18" height="18" align="middle" alt="">&nbsp;Git
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tools/frameworks-dark.svg">
+    <img src="./assets/tools/frameworks.svg" width="202" height="28" alt="Flutter · Dart · Swift">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tools/platforms-dark.svg">
+    <img src="./assets/tools/platforms.svg" width="235" height="28" alt="Android · TypeScript · Git">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://hey-rickytse.com/">Ricky Lab 博客</a> &nbsp;·&nbsp;
+  <a href="https://hey-rickytse.com/">Ricky&nbsp;Lab&nbsp;博客</a> &nbsp;·&nbsp;
   <a href="https://hey-rickytse.com/#about">联系我</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Jally3/Jive/issues">Jive 反馈</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Jally3/LightWatch/issues">LightWatch 反馈</a>
+  <a href="https://github.com/Jally3/Jive/issues">Jive&nbsp;反馈</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Jally3/LightWatch/issues">LightWatch&nbsp;反馈</a>
 </p>
